@@ -1,8 +1,8 @@
 class Macsweep < Formula
   desc "Clean up and look after your Mac from a simple terminal menu"
   homepage "https://github.com/shannong57/macsweep"
-  url "https://github.com/shannong57/macsweep/archive/refs/tags/v0.15.1.tar.gz"
-  sha256 "68f1863e3c0832a2390578465925e81d1bcbdc8eadf9d1cbb79b8005e6902668"
+  url "https://github.com/shannong57/macsweep/archive/refs/tags/v0.16.0.tar.gz"
+  sha256 "e1dcb8d49cba6bfd3bd2e1f1b6c6c77cad8948a7848cc6418be01c403ba6dee1"
   license "MIT"
 
   depends_on :macos
